@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_subquery",
+  "source_file": "Program 2.sas",
+  "source_blob_sha": "6e392f3dea538cfa4bc161bff42c053f8a62f5dc",
+  "source_commit": "9c538919ae28bc4016141e25995b5e2a1a466c3c",
+  "notes": "Part C Q#5: nested subquery finding the vehicle with the second-highest RentalPricePerDay (MAX excluding the overall MAX), plus an OUTOBS-limited ORDER BY DESC check. Schema + INSERT rows reproduced from Program 1.sas; LIB1645 bound to a local libname."
+}

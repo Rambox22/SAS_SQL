@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_groupby",
+  "source_file": "Program 2.sas",
+  "source_blob_sha": "6e392f3dea538cfa4bc161bff42c053f8a62f5dc",
+  "source_commit": "9c538919ae28bc4016141e25995b5e2a1a466c3c",
+  "notes": "Part B Q#1 and Q#5: GROUP BY / HAVING aggregation over the Vehicle table (duplicate models, average rental price by make). Schema + INSERT rows are reproduced from Program 1.sas so the queries have data to run against; LIB1645 bound to a local libname."
+}

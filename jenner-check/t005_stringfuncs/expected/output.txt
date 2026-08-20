@@ -1,0 +1,14 @@
+Name          Address                           Phone         EmailAddress
+------------  --------------------------------  ------------  -------------------
+SMITH John    123 Main St Melbourne 3000        123-456-7890  john@example.com
+BROWN Emma    456 High St Sydney CBD 2000       987-654-3210  emma@example.com
+CHEN Michael  789 Queen St Brisbane CBD 4000    456-789-0123  michael@example.com
+JOHNSON Lisa  567 George St Perth CBD 6000      234-567-8901  lisa@example.com
+TAYLOR David  890 King St Adelaide CBD 5000     345-678-9012  david@example.com
+WHITE Sarah   901 Collins St Canberra CBD 2600  678-901-2345  sarah@example.com
+Name
+--------------
+LEE, David
+WONG, Sarah
+SMITH, James
+TAYLOR, Daniel

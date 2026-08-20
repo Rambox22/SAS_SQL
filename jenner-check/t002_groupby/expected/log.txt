@@ -1,0 +1,64 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library LIB1645 assigned path=/tmp/work/r_0272b3e68e814102ad058011ed7ff452/work/234ad9bc-ea02-4502-b6d9-7dfead7484cf.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.Customer1645 created with 6 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.Employee1645 created with 6 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.RentalLocation1645 created with 7 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.Vehicle1645 created with 6 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.VehicleAvailability1645 created with 5 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.RentalTransaction1645 created with 8 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table LIB1645.Reservation1645 created with 8 columns.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 6 row(s) inserted into LIB1645.CUSTOMER1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 9 row(s) inserted into LIB1645.EMPLOYEE1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 6 row(s) inserted into LIB1645.RENTALLOCATION1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 7 row(s) inserted into LIB1645.VEHICLE1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 6 row(s) inserted into LIB1645.VEHICLEAVAILABILITY1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 6 row(s) inserted into LIB1645.RentalTransaction1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: 6 row(s) inserted into LIB1645.reservation1645.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

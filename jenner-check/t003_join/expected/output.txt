@@ -1,0 +1,10 @@
+VehicleID1645  Make    model   AvailibilityStatus
+-------------  ------  ------  ------------------
+          204  Altima  Nissan  Unavailable
+VehicleID1645  Make     model
+-------------  -------  ---------
+          201  Camry    Toyota
+          202  Civic    Honda
+          203  Focus    Ford
+          205  Malibu   Chevrolet
+          206  Elantra  Hyundai
