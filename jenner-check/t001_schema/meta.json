@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_schema",
+  "source_file": "Program 1.sas",
+  "source_blob_sha": "04d4aa5d43a1901eb2f7dba587c297b248c8ed3f",
+  "source_commit": "9c538919ae28bc4016141e25995b5e2a1a466c3c",
+  "notes": "DDL section of Program 1.sas (table creation for the rental-car schema: Customer, Employee, RentalLocation, Vehicle, VehicleAvailability, RentalTransaction, Reservation, all with PK/FK constraints). The DROP TABLE housekeeping block later in the file was excluded since it isn't part of the creation logic. LIB1645 (undefined in the source) is bound to a local WORK-backed libname so the same PROC SQL DDL runs unmodified."
+}

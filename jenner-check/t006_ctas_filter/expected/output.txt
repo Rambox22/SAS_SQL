@@ -1,0 +1,13 @@
+transactionid1645  vehicleid1645  locationid1645  employeeid1645  customerid1645  rentaldate  returndate  rentalprice
+-----------------  -------------  --------------  --------------  --------------  ----------  ----------  -----------
+              501            201             301             701               1   01MAY2024   05MAY2024          200
+              502            202             302             702               5   03MAY2024   07MAY2024          240
+              503            203             303             703               3   05MAY2024   10MAY2024          275
+              504            204             304             704               4   07MAY2024   12MAY2024          225
+              505            205             305             705               2   09MAY2024   14MAY2024          260
+              506            206             306             706               6   11MAY2024   16MAY2024          280
+ReservationID1645  VehicleID1645  DropoffLocation
+-----------------  -------------  ----------------
+              104            205  Oak Park
+              103            204  Canberra Airport
+              105            206  Oak Park

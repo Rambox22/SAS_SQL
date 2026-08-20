@@ -1,0 +1,12 @@
+model   VehicleCount
+------  ------------
+Toyota             2
+Make     AVGRENTALPRICE
+-------  --------------
+Elantra             280
+Focus               270
+Malibu              260
+Civic               240
+Altima              225
+Camry               200
+Prado               200
